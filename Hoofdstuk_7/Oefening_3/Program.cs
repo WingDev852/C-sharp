@@ -18,4 +18,4 @@ static int GrootsteVanDrie(int getal1, int getal2, int getal3)
     return grootste;
 }
 
-Console.Write(GrootsteVanDrie(5,9,9));
+System.Console.WriteLine(GrootsteVanDrie(10,9,8));

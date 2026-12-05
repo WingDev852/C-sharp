@@ -28,3 +28,5 @@ static double BerekenOppervlakte(double diameter)
 {
     return Math.Round(3.14);
 }
+
+System.Console.WriteLine(BerekenOppervlakte(10));
