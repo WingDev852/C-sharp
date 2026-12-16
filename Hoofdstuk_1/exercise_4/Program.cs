@@ -30,3 +30,5 @@ Console.WriteLine();
 Console.WriteLine($"Er was eens een {dier} uit {stad}. Elke dag at hij {eten}, en alles in zijn huis was {kleur}.");
     }
 }
+
+test
