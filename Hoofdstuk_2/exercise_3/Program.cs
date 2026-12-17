@@ -4,6 +4,11 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        int september = 224;
+        int oktober = 177;
+        int november = 210;
+
+        double gemiddeld = september + oktober + november/3;
+        Console.WriteLine($"Je sliep gemiddeld: {gemiddeld} uren per maand.");
     }
 }
