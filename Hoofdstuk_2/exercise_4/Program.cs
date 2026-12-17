@@ -12,14 +12,14 @@ class Program
 
 int a = 5;
 int b = a++;
-Console.WriteLine($"{a} {b}"); // 5 6
+Console.WriteLine($"{a} {b}"); // 5 6 X 6 5
 
 Console.WriteLine(9 / 2); //4
 Console.WriteLine(9 / 2.0); //4.5
 Console.WriteLine(1.0 * 7 / 2); //3.5
-Console.WriteLine(1.0 * (7 / 2)); //3.0
-Console.WriteLine(-7 / 2); //-3
-Console.WriteLine(17 % 5 * 2); //1
+Console.WriteLine(1.0 * (7 / 2)); //3.0 X 3
+Console.WriteLine(-7 / 2); //-3 
+Console.WriteLine(17 % 5 * 2); //1 X 4
 
     }
 }
