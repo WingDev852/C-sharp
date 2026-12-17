@@ -8,7 +8,7 @@ class Program
         int oktober = 177;
         int november = 210;
 
-        double gemiddeld = september + oktober + november/3;
+        double gemiddeld = (september + oktober + november)/3.0;
         Console.WriteLine($"Je sliep gemiddeld: {gemiddeld} uren per maand.");
     }
 }
